@@ -1,16 +1,15 @@
 ---
 _schema: default
 title: Contact
-description: >-
-  Where to find Steph Stephens — Instagram, YouTube, SoundCloud, Spotify, Apple
-  Music and Amazon Music. Booking and press enquiries by DM.
+description: Where to find Steph Stephens — Instagram, YouTube, SoundCloud,
+  Spotify, Apple Music and Amazon Music. Booking and press enquiries by DM.
+keywords: []
 pageSections:
   - _component: page-sections/heroes/hero-center
     sectionLabel: Page header
     eyebrow: Say something
     heading: Find me
-    subtext: >-
-      No forms, no inbox that never gets checked. Everything goes through the
+    subtext: No forms, no inbox that never gets checked. Everything goes through the
       links below.
     buttonSections: []
     maxContentWidth: lg
@@ -18,6 +17,14 @@ pageSections:
     paddingVertical: 5xl
     colorScheme: inherit
     backgroundColor: base
+    background:
+      type: image
+      positionVertical: top
+      positionHorizontal: center
+      priority: false
+      imageSource: ''
+      imageAlt: ''
+      overlay: 0
   - _component: page-sections/info-blocks/marquee-band
     sectionLabel: Ticker
     items:
@@ -31,8 +38,7 @@ pageSections:
     sectionLabel: Links
     eyebrow: Everywhere
     heading: All the places
-    subtext: >-
-      New music lands on SoundCloud first, then YouTube, then everywhere else.
+    subtext: New music lands on SoundCloud first, then YouTube, then everywhere else.
     links:
       - label: Instagram
         handle: '@steph.stephens.poser'
@@ -63,6 +69,14 @@ pageSections:
     paddingVertical: 5xl
     colorScheme: inherit
     backgroundColor: base
+    background:
+      type: image
+      positionVertical: center
+      positionHorizontal: center
+      priority: false
+      imageSource: ''
+      imageAlt: ''
+      overlay: 0
   - _component: page-sections/features/feature-split
     sectionLabel: Booking
     eyebrow: Booking · Press
@@ -95,6 +109,14 @@ pageSections:
     paddingVertical: 5xl
     colorScheme: inherit
     backgroundColor: surface
+    background:
+      type: image
+      positionVertical: top
+      positionHorizontal: center
+      priority: false
+      imageSource: ''
+      imageAlt: ''
+      overlay: 0
   - _component: page-sections/info-blocks/marquee-band
     sectionLabel: Ticker two
     items:
@@ -108,8 +130,7 @@ pageSections:
   - _component: page-sections/ctas/cta-center
     sectionLabel: Closing CTA
     heading: Or just go listen
-    subtext: >-
-      Twenty-five tracks across three releases. Start at the beginning.
+    subtext: Twenty-five tracks across three releases. Start at the beginning.
     buttonSections:
       - _component: building-blocks/core-elements/button
         text: The music
@@ -125,5 +146,13 @@ pageSections:
     paddingVertical: 5xl
     colorScheme: inherit
     backgroundColor: base
+    background:
+      type: image
+      positionVertical: top
+      positionHorizontal: center
+      priority: false
+      imageSource: ''
+      imageAlt: ''
+      overlay: 0
     rounded: false
 ---
